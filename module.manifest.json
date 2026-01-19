@@ -1,0 +1,16 @@
+{
+  "moduleId": "webwaka-core-monitoring",
+  "version": "0.0.0",
+  "class": "core",
+  "name": "Monitoring Core",
+  "description": "Integrations & Analytics - Monitoring and observability",
+  "repository": "https://github.com/changerplanet/webwaka-core-monitoring",
+  "author": "WebWaka Team",
+  "license": "TBD",
+  "capabilities": [],
+  "dependencies": [],
+  "exports": {
+    "types": "./dist/index.d.ts",
+    "main": "./dist/index.js"
+  }
+}
